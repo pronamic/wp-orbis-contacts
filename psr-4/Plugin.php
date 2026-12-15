@@ -77,6 +77,5 @@ final class Plugin {
 		new ContactSelect2Controller( $this->plugin_file );
 		new Blocks();
 		new TemplateController();
-		new CliController();
 	}
 }
